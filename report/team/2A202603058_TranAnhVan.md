@@ -11,7 +11,7 @@ TODO-1/2: kiểm phiếu real, chia tập và ma trận phủ; setup Python 3.12
 
 Bằng chứng: tests/test_hoso.py; ket-qua/issue_list_hoso.csv; ket-qua/report_CAB-B01.csv; report/team/group_report.md.
 
-Code và tài liệu được làm với trợ lý AI. Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp; không giả định cá nhân đã tự ký xác nhận từng dòng trong gói bàn giao. Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
+Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
 
 ## Kết quả kiểm chứng chung
 
