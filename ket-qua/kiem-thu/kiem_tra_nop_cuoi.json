@@ -1,0 +1,108 @@
+{
+  "technical_status": "PASS",
+  "audit_base_commit": "553bd49f06d49a783bffc0d7f5b7d0898973325b",
+  "python": "3.11.7",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "opencv-python": "4.14.0.94"
+  },
+  "unit_tests_passed": 20,
+  "submission_audit": {
+    "status": "PASS",
+    "report_reproduced": true,
+    "flags": 77,
+    "flags_by_part": {
+      "hoso": 27,
+      "dms": 27,
+      "oms": 23
+    },
+    "issues": 57,
+    "decisions": {
+      "loi_that": 52,
+      "hop_le": 5
+    },
+    "oms_high": 18,
+    "all_oms_high_covered": true,
+    "unchanged_inputs": true,
+    "private_self_assessments_untracked": true,
+    "self_assessment_submission": "repo",
+    "self_assessment_scores": {
+      "report/team/tu_cham_2A202603058.csv": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "report/team/tu_cham_2A202603129.csv": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "report/team/tu_cham_2A202603173.csv": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "practice": {
+    "precision_required": 0.8387096774193549,
+    "recall_required": 1.0,
+    "required_matched": 26,
+    "required_total": 26,
+    "required_points": 40,
+    "duplicates": 11
+  },
+  "issue_counts": {
+    "hoso": 7,
+    "dms": 27,
+    "oms": 23
+  },
+  "evidence_images_valid": 46,
+  "demo_images_valid": [
+    "xem_cab_9002_ear.png",
+    "xem_cab_9002_f85.png",
+    "xem_oms_9.png"
+  ],
+  "internal_links_valid": 83,
+  "ai_cases_verified": {
+    "EAR": {
+      "wrong": 5,
+      "correct": 5
+    },
+    "OMS": {
+      "wrong": 5,
+      "correct": 5
+    }
+  },
+  "self_assessment_files": [
+    "report/team/tu_cham_2A202603058.csv",
+    "report/team/tu_cham_2A202603129.csv",
+    "report/team/tu_cham_2A202603173.csv"
+  ],
+  "personal_evidence_gaps": {},
+  "member_review_confirmed": true,
+  "member_review_confirmation": "report/team/xac_nhan_ra_soat.json",
+  "submission_ready": true,
+  "submission_status": "READY: đủ hồ sơ, kiểm tra kỹ thuật đạt và có xác nhận rà soát do Minh thông báo.",
+  "self_assessment_score_status": "Mức tự chấm đề xuất theo sản phẩm và minh chứng từng người, không phải điểm Coach.",
+  "sha256": {
+    "src/kiem_cabin.py": "82940981cfbf4adbcb9591ead0daec9b535d79c1abdfe335926c71caba67f73c",
+    "src/cabin_chuan.py": "9af7ffc8af0be9487b952ff454519e46551df4576305c15bebcf64345756df83",
+    "ket-qua/report_CAB-B01.csv": "f1db770284c6e1019a31cd9b84102aa15065e878a9c2dce052b0910688467f7c",
+    "ket-qua/issue_list.csv": "a7d316fa801fb737ca55029881b85eb6d314c34427a7a54714beda08bd556a42",
+    "report/team/tu_cham_2A202603058.csv": "3f09cf65d8940c2c438580d8eda12f32066b409b99b0b9f684a3369c05498285",
+    "report/team/tu_cham_2A202603129.csv": "b89504cc358a4dc1ae2627e4e415d901624618cf31d3ff37775a3f098fcd629b",
+    "report/team/tu_cham_2A202603173.csv": "bf43b45f30c642ebd15b4d9a81c1d12f33a9b7901b1639f216f71617edc7d626"
+  }
+}

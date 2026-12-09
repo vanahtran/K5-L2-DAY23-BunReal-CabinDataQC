@@ -11,7 +11,7 @@ TODO-1/2: kiểm phiếu real, chia tập và ma trận phủ; setup Python 3.12
 
 Bằng chứng: tests/test_hoso.py; ket-qua/issue_list_hoso.csv; ket-qua/report_CAB-B01.csv; report/team/group_report.md.
 
-Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
+Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Ngày09/12/2026, Minh thông báo cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
 
 ## Kết quả kiểm chứng chung
 
@@ -27,4 +27,4 @@ Cờ máy là câu hỏi. Cần đối chiếu ảnh/frame và bảng liên quan
 
 Rà lại phần việc và kết luận với bằng chứng, xử lý các lỗi được giao trong quy trình thực tế và tái QC. Với bài lab, giữ đầu vào nguyên trạng. Nhóm quyết định Hold theo [Ô 4](group_report.md); hoàn tất bài nộp không đồng nghĩa được Release dữ liệu.
 
-Tự rà mức tự chấm tại `local/tu_cham_2A202603058.csv`; tự nộp URL fork public và Ô 5 bằng tài khoản LMS theo hạn Coach. Ô 5 không đưa lên fork public.
+Ô 5 nộp trên repo theo yêu cầu mới của Coach: [CSV tự chấm của Văn](tu_cham_2A202603058.csv). Sáu mức 2/3 là đề xuất dựa trên sản phẩm và minh chứng của Văn từ Day16–23, gồm báo cáo Day18/Day19 trên repo cá nhân; mỗi dòng có việc cần củng cố trước Day24. Từng mức cần được rà theo năng lực thực tế, không phải điểm Coach chấm.

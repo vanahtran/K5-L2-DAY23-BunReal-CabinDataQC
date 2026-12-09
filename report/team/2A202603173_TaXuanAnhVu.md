@@ -11,7 +11,7 @@ TODO-6/7: mặt nạ dây an toàn và pose 17 điểm. Có thêm kiểm OMS nâ
 
 Bằng chứng: tests/test_vu_oms.py; ket-qua/prompt_ai.md; ket-qua/kiem-thu/oms_ai_5_sai_5_dung.csv; 23 cờ OMS, đủ 18 cao.
 
-Code và tài liệu được làm với trợ lý AI. Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp; không giả định cá nhân đã tự ký xác nhận từng dòng trong gói bàn giao. Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
+Code và tài liệu có sử dụng AI theo quy định lab. Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Ngày09/12/2026, Minh thông báo cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
 
 ## Kết quả kiểm chứng chung
 
@@ -27,4 +27,4 @@ Cờ máy là câu hỏi. Cần đối chiếu ảnh/frame và bảng liên quan
 
 Rà lại phần việc và kết luận với bằng chứng, xử lý các lỗi được giao trong quy trình thực tế và tái QC. Với bài lab, giữ đầu vào nguyên trạng. Nhóm quyết định Hold theo [Ô 4](group_report.md); hoàn tất bài nộp không đồng nghĩa được Release dữ liệu.
 
-Tự rà mức tự chấm tại `local/tu_cham_2A202603173.csv`; tự nộp URL fork public và Ô 5 bằng tài khoản LMS theo hạn Coach. Ô 5 không đưa lên fork public.
+Ô 5 nộp trên repo theo yêu cầu mới của Coach: [CSV tự chấm của Vũ](tu_cham_2A202603173.csv). Sáu mức 2/3 là đề xuất dựa trên sản phẩm và minh chứng của Vũ từ Day16–23, gồm báo cáo Day18/Day19 trên repo cá nhân; mỗi dòng có việc cần củng cố trước Day24. Từng mức cần được rà theo năng lực thực tế, không phải điểm Coach chấm.

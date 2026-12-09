@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Bangkok",
+  "reported_by": {
+    "mssv": "2A202603129",
+    "name": "Đinh Hữu Minh"
+  },
+  "statement": "Cả ba đã xem và xác nhận",
+  "scope": [
+    "issue_list và bằng chứng ảnh/frame/bảng",
+    "báo cáo cá nhân của ba thành viên"
+  ],
+  "reviewed_members": [
+    {"mssv": "2A202603058", "name": "Trần Anh Văn"},
+    {"mssv": "2A202603129", "name": "Đinh Hữu Minh"},
+    {"mssv": "2A202603173", "name": "Tạ Xuân Anh Vũ"}
+  ],
+  "confirmation_method": "Minh thông báo cả ba thành viên đã xem issue, bằng chứng và rà báo cáo cá nhân; đây là ghi nhận thông báo của đại diện nhóm, không phải chữ ký điện tử riêng của từng người.",
+  "review_confirmed": true
+}

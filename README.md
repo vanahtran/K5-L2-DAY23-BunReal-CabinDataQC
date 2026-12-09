@@ -1,9 +1,18 @@
 # Day 23 · GĐ2 — Thực hành: kiểm chéo lô cabin CAB-B01 theo Bài 1–4
 
+## Bản nộp nhóm BunReal
+
+Nhóm K5-L2: Trần Anh Văn, Đinh Hữu Minh, Tạ Xuân Anh Vũ. Đã hoàn thành7 TODO; report có77 cờ,57 issue có kết luận, đủ18/18 OMS mức cao. Lô luyện đạt precision83,9%, recall100%, tương ứng40/40 phần script luyện; chưa phải điểm chấm CAB-B01. Lô dữ liệu được quyết định **Hold**.
+
+- [Thành viên và phân công](TEAM.md), [Ô4](report/team/group_report.md), [biên bản kiểm tra trước nộp](docs/kiem-tra-truoc-nop.md).
+- CSV Ô5 nộp trên repo: [Văn](report/team/tu_cham_2A202603058.csv), [Minh](report/team/tu_cham_2A202603129.csv), [Vũ](report/team/tu_cham_2A202603173.csv).
+- [Danh mục kết quả cuối và snapshot tham chiếu](ket-qua/README.md). [Xác nhận rà soát](report/team/xac_nhan_ra_soat.json) do Minh thông báo ngày09/12/2026.
+- Chạy `python src/kiem_tra_nop_cuoi.py` từ môi trường có dependency để tái kiểm toàn bộ; kết quả ở `ket-qua/kiem-thu/kiem_tra_nop_cuoi.json`.
+
 **Bài làm BunReal:** đã tích hợp TODO-1…7; 20/20 test đạt; lô luyện precision bắt buộc 83,9%, recall 100%. Xem [bộ nộp](ket-qua/README.md), [thành viên](TEAM.md) và [Ô 4 — Hold](report/team/group_report.md). Chạy `python src/soat_bai_nop.py` để kiểm report tái tạo và độ phủ issue.
 
 AI20K · L2–L3 · Section 6 Trong cabin. Buổi 4 giờ: lý thuyết + demo, rồi 60 phút thực hành trong lớp.
-Phần còn lại là **Lab Assignment** làm theo nhóm. Xem [hướng dẫn nộp](SUBMISSION.md) về fork, hồ sơ và hạn LMS.
+Phần còn lại là **Lab Assignment** làm theo nhóm. Xem [hướng dẫn nộp](SUBMISSION.md) về fork, hồ sơ và hạn Coach công bố.
 
 ## Bối cảnh
 

@@ -20,6 +20,6 @@ test_five_wrong_five_correct_through_checker (test_vu_oms.OmsAiTest.test_five_wr
 test_missing_skeleton_is_separate_rule (test_vu_oms.OmsAiTest.test_missing_skeleton_is_separate_rule) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 0.088s
+Ran 20 tests in 0.239s
 
 OK

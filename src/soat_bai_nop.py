@@ -9,6 +9,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+MEMBERS = ('2A202603058', '2A202603129', '2A202603173')
+RELEASE_BASE = '5a1bdeeed38d3699a0165cb55916ce466d57d208'
 sys.path.insert(0, str(ROOT / 'src'))
 import cham_report as grade
 
@@ -46,11 +48,11 @@ def main():
                 'ket-qua/prompt_ai.md', 'report/team/group_report.md',
                 'report/team/2A202603058_TranAnhVan.md',
                 'report/team/2A202603129_DinhHuuMinh.md',
-                'report/team/2A202603173_TaXuanAnhVu.md',
-                'report/team/tu_cham_2A202603129.csv']
+                'report/team/2A202603173_TaXuanAnhVu.md']
+    required += [f'report/team/tu_cham_{mssv}.csv' for mssv in MEMBERS]
     for name in required:
         require((ROOT / name).is_file(), f'Thiếu {name}')
-    functions = {n.name: n for n in ast.parse((ROOT / 'src/kiem_cabin.py').read_text()).body
+    functions = {n.name: n for n in ast.parse((ROOT / 'src/kiem_cabin.py').read_text(encoding='utf-8')).body
                  if isinstance(n, ast.FunctionDef)}
     for number in range(1, 8):
         fn = next(n for name, n in functions.items() if name.startswith(f'todo{number}_'))
@@ -87,14 +89,15 @@ def main():
         require(not any(r['phan'] == 'oms' and r['doi_tuong'] == str(sample) for r in report),
                 f'Ảnh ngoài cờ {sample} thực tế có cờ OMS')
         require((ROOT / f'ket-qua/issue/ngoai_co/oms_{sample:04}.png').is_file(), 'Thiếu ảnh ngoài cờ')
-    subprocess.run(['git', 'diff', '--exit-code', 'HEAD', '--', 'lo', 'luyen'], cwd=ROOT,
+    subprocess.run(['git', 'diff', '--exit-code', RELEASE_BASE, '--', 'lo', 'luyen',
+                    'src/cabin_chuan.py', 'src/cham_report.py', 'tests/test_qc.py'], cwd=ROOT,
                    check=True, stdout=subprocess.DEVNULL)
     tracked_private = subprocess.check_output(['git', 'ls-files', 'local'], cwd=ROOT, text=True).strip()
     require(not tracked_private, 'Bản nháp local đang bị Git theo dõi')
-    allowed = {f'report/team/tu_cham_{mssv}.csv' for mssv in ('2A202603058', '2A202603129', '2A202603173')}
+    allowed = {f'report/team/tu_cham_{mssv}.csv' for mssv in MEMBERS}
     tracked_assessments = subprocess.check_output(['git', 'ls-files', '*tu_cham_*.csv'], cwd=ROOT, text=True).splitlines()
     require(set(tracked_assessments) <= allowed, 'CSV tự chấm ngoài đường dẫn nộp đã quy định')
-    require('report/team/tu_cham_2A202603129.csv' in tracked_assessments, 'CSV Ô5 của Minh chưa được Git theo dõi')
+    require(set(tracked_assessments) == allowed, 'Chưa đủ CSV Ô5 của cả ba thành viên trong Git')
     assessments = {path: validate_self_assessment(path) for path in tracked_assessments}
     result = dict(status='PASS', report_reproduced=True, flags=len(report),
                   flags_by_part=dict(Counter(r['phan'] for r in report)),

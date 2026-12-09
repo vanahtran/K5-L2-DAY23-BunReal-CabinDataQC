@@ -26,7 +26,7 @@ Phần phụ trách: Vũ — TODO-6/7; chủ đề thử chính: pose_thieu_scop
 
 Kết quả: bộ SAI5/5 cờ; bộ ĐÚNG0/5 cờ. Test bổ sung person thiếu pose chỉ tạo thieu_pose, không tạo pose_thieu_scope. Các ca là dữ liệu tổng hợp độc lập, không lấy từ đáp án chấm.
 
-Lệnh: `.venv/bin/python -m unittest discover -s tests -v` (macOS/Linux); Windows dùng `.venv/Scripts/python.exe`..
+Lệnh: `.venv/bin/python -m unittest discover -s tests -v` (macOS/Linux); Windows dùng `.venv/Scripts/python.exe`.
 Code: tests/test_vu_oms.py; helper: src/kiem_cabin.py::pose_can_uncertain; [kết quả CSV](kiem-thu/oms_ai_5_sai_5_dung.csv).
 
 ## Điều chỉnh và giới hạn
@@ -41,4 +41,4 @@ Bộ10 ca EAR ở tests/test_minh_ear.py và [ai_5_sai_5_dung.csv](kiem-thu/ai_5
 
 ## Chạy lại sau tích hợp
 
-Ngày09/12/2026:20/20 unittest đạt. Hai bộ5 sai/5 đúng được chạy lại trên code tích hợp; kết quả vẫn5/5 cờ cho bộ sai,0/5 cờ cho bộ đúng. Phiên tích hợp có trợ lý kiểm chéo ảnh/bảng; không coi là thành viên tự ký xác nhận.
+Ngày09/12/2026:20/20 unittest đạt. Hai bộ5 sai/5 đúng được chạy lại trên code tích hợp; kết quả vẫn5/5 cờ cho bộ sai,0/5 cờ cho bộ đúng. Minh đã thông báo cả ba thành viên xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](../report/team/xac_nhan_ra_soat.json).
