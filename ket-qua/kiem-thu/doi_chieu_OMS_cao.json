@@ -1,0 +1,146 @@
+[
+  {
+    "ma_issue": "I-006",
+    "image_id": "3",
+    "vi_tri": "ann=15;18",
+    "quy_tac": "trung_ghe",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0003.png"
+  },
+  {
+    "ma_issue": "I-007",
+    "image_id": "9",
+    "vi_tri": "ann=51",
+    "quy_tac": "tre_ghe_lai",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0009.png"
+  },
+  {
+    "ma_issue": "I-008",
+    "image_id": "12",
+    "vi_tri": "ann=85",
+    "quy_tac": "thieu_thuoc_tinh",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0012.png"
+  },
+  {
+    "ma_issue": "I-048",
+    "image_id": "17",
+    "vi_tri": "ann=117",
+    "quy_tac": "thieu_mat_na",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0017.png"
+  },
+  {
+    "ma_issue": "I-049",
+    "image_id": "19",
+    "vi_tri": "ann=131;132",
+    "quy_tac": "mat_na_trung",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0019.png"
+  },
+  {
+    "ma_issue": "I-050",
+    "image_id": "21",
+    "vi_tri": "ann=146;145",
+    "quy_tac": "mat_na_phu_tay",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0021.png"
+  },
+  {
+    "ma_issue": "I-051",
+    "image_id": "33",
+    "vi_tri": "ann=219",
+    "quy_tac": "thieu_mat_na",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0033.png"
+  },
+  {
+    "ma_issue": "I-052",
+    "image_id": "38",
+    "vi_tri": "ann=246",
+    "quy_tac": "thieu_mat_na",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0038.png"
+  },
+  {
+    "ma_issue": "I-053",
+    "image_id": "23",
+    "vi_tri": "ann=160",
+    "quy_tac": "pose_dao_lr",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0023.png"
+  },
+  {
+    "ma_issue": "I-054",
+    "image_id": "23",
+    "vi_tri": "ann=160",
+    "quy_tac": "pose_dao_lr",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0023.png"
+  },
+  {
+    "ma_issue": "I-055",
+    "image_id": "26",
+    "vi_tri": "ann=180",
+    "quy_tac": "pose_occ_out",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0026.png"
+  },
+  {
+    "ma_issue": "I-056",
+    "image_id": "28",
+    "vi_tri": "ann=194",
+    "quy_tac": "pose_thieu_scope",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0028.png"
+  },
+  {
+    "ma_issue": "I-057",
+    "image_id": "31",
+    "vi_tri": "ann=206",
+    "quy_tac": "thieu_pose",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0031.png"
+  },
+  {
+    "ma_issue": "I-064",
+    "image_id": "3",
+    "vi_tri": "ann=18",
+    "quy_tac": "seat_theo_hong",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0003.png"
+  },
+  {
+    "ma_issue": "I-066",
+    "image_id": "15",
+    "vi_tri": "ann=107",
+    "quy_tac": "seat_theo_hong",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0015.png"
+  },
+  {
+    "ma_issue": "I-067",
+    "image_id": "15",
+    "vi_tri": "ann=106;107",
+    "quy_tac": "ghe_tre_lech",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0015.png"
+  },
+  {
+    "ma_issue": "I-069",
+    "image_id": "33",
+    "vi_tri": "ann=219",
+    "quy_tac": "belt_khong_can_cu",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0033.png"
+  },
+  {
+    "ma_issue": "I-072",
+    "image_id": "38",
+    "vi_tri": "ann=246",
+    "quy_tac": "seat_theo_hong",
+    "quyet_dinh": "loi_that",
+    "bang_chung": "ket-qua/issue/oms_0038.png"
+  }
+]

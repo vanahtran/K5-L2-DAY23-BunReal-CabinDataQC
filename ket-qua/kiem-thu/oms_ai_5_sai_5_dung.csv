@@ -1,0 +1,11 @@
+﻿ca,loai,dau_vao,co_ky_vong,co_thuc_te,ket_qua
+S1_5_visible_thieu_scope,SAI,{},1,1,PASS
+S2_4_visible_scope_sai,SAI,"{""visible_count"": 4, ""scope"": ""FULL_BODY""}",1,1,PASS
+S3_1_visible,SAI,"{""visible_count"": 1}",1,1,PASS
+S4_scope_khong_dong_nhat,SAI,"{""scope"": ""UNCERTAIN_SCOPE"", ""one_blank"": true}",1,1,PASS
+S5_moc_dau_5_con_toa_do,SAI,"{""last_head"": true}",1,1,PASS
+D1_dung_6_visible,DUNG,"{""visible_count"": 6}",0,0,PASS
+D2_17_visible,DUNG,"{""visible_count"": 17}",0,0,PASS
+D3_5_visible_scope_dung,DUNG,"{""scope"": ""UNCERTAIN_SCOPE""}",0,0,PASS
+D4_khong_con_moc_dau,DUNG,"{""visible_count"": 5, ""no_head"": true}",0,0,PASS
+D5_head_occluded_scope_dung,DUNG,"{""visible_count"": 0, ""occluded_head"": true, ""scope"": ""UNCERTAIN_SCOPE""}",0,0,PASS

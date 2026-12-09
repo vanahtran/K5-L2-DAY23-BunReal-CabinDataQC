@@ -1,16 +1,35 @@
-# Nhóm Day 23 · Cabin Data QC
+# Nhóm BunReal · K5-L2 · Day 23
 
-- Tên nhóm
-- Level/lớp
-- URL fork public
+- Lớp: K5-L2.
+- Fork public: https://github.com/vanahtran/K5-L2-DAY23-BunReal-CabinDataQC (đã xác nhận public qua GitHub API ngày 09/12/2026).
+- Ngày hoàn thiện: 09/12/2026, GMT+7.
 
-| MSSV | Họ và tên | Phần việc | Người kiểm chéo |
+| MSSV | Họ và tên | Phần việc | Người kiểm chéo theo phân công |
 | --- | --- | --- | --- |
-| | | | |
+| 2A202603058 | Trần Anh Văn | TODO-1/2 hồ sơ, setup, tích hợp, tổng hợp Ô 4 và soát bộ nộp | Đinh Hữu Minh |
+| 2A202603129 | Đinh Hữu Minh | TODO-3/4/5 DMS; EAR, sự kiện, landmark và bộ kiểm chứng | Tạ Xuân Anh Vũ |
+| 2A202603173 | Tạ Xuân Anh Vũ | TODO-6/7 OMS; mask, pose, prompt AI và bộ kiểm chứng | Trần Anh Văn |
+
+## Kết quả bàn giao
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
-| Setup và tích hợp script | | |
-| Đối chiếu cờ DMS, OMS và hồ sơ | | |
-| Tổng hợp Ô 4 và quyết định lô | | |
-| Soát fork và hồ sơ nộp | | |
+| Setup và tích hợp | Trần Anh Văn | src/kiem_cabin.py; requirements-viewer.txt; tests/test_hoso.py |
+| DMS | Đinh Hữu Minh | TODO-3/4/5; tests/test_minh_ear.py; 27 cờ DMS trong issue_list.csv |
+| OMS và quy tắc AI | Tạ Xuân Anh Vũ | TODO-6/7; tests/test_vu_oms.py; prompt_ai.md; 23 cờ OMS, đủ 18 OMS cao |
+| Hồ sơ | Trần Anh Văn | TODO-1/2; 7 cờ hồ sơ đã đối chiếu bảng gốc |
+| Ô 4 và quyết định lô | Trần Anh Văn tổng hợp | report/team/group_report.md: Hold; 77 cờ máy, 57 cờ kiểm chéo |
+| Báo cáo cá nhân | Cả ba | Ba báo cáo đặt tên theo MSSV trong report/team/ |
+| Ô 5 riêng | Từng người tự nộp | local/tu_cham_<MSSV>.csv, được Git bỏ qua; không đưa lên fork public |
+
+## Kiểm chứng phiên bản tích hợp
+
+- Đã hoàn thành cả TODO-1…7; có thêm ba nhóm quy tắc nâng cao DMS/OMS từ gói bàn giao.
+- 20/20 test đạt. Lô luyện: precision bắt buộc 83,9%, recall 100% (26/26), điểm script luyện 40/40. Đây không phải điểm CAB-B01.
+- Report CAB-B01 tái tạo được: 27 hồ sơ + 27 DMS + 23 OMS = 77 cờ; 18 cờ OMS mức cao.
+- Issue list cuối: 57 dòng, 52 cờ có vấn đề cần sửa, 5 cờ hợp lệ. Nhiều cờ cùng nguyên nhân, không phải 52 lỗi độc lập.
+- Các kết luận ảnh/bảng được kiểm chéo với trợ lý trong phiên tích hợp; không ghi nhận thành viên đã tự ký xác nhận khi chưa có xác nhận riêng. Phân công kiểm chéo ở bảng trên không thay cho lịch sử thực hiện.
+- Dữ liệu đầu vào lo/ và luyen/ giữ nguyên; các việc sửa dữ liệu trong issue list là đề xuất, chưa thực hiện trên bộ lab.
+- Từng thành viên phải tự nộp URL fork và Ô 5 bằng tài khoản LMS, theo hạn Coach công bố. Ô 5 có mức tự chấm đề xuất, cần mỗi người rà lại theo năng lực thực tế.
+
+Xem [Ô 4](report/team/group_report.md), [danh mục bộ nộp](ket-qua/README.md) và [hướng dẫn tích hợp](docs/tich-hop-ho-so.md).

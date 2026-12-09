@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "report_reproduced": true,
+  "flags": 77,
+  "flags_by_part": {
+    "hoso": 27,
+    "dms": 27,
+    "oms": 23
+  },
+  "issues": 57,
+  "decisions": {
+    "loi_that": 52,
+    "hop_le": 5
+  },
+  "oms_high": 18,
+  "all_oms_high_covered": true,
+  "unchanged_inputs": true,
+  "private_self_assessments_untracked": true
+}

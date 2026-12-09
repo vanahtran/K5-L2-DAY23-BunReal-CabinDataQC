@@ -1,0 +1,25 @@
+test_each_tick_and_voluntary_and_withdrawal_are_checked (test_hoso.HoSoTest.test_each_tick_and_voluntary_and_withdrawal_are_checked) ... ok
+test_main_uses_new_consent_checker_and_can_be_called_twice (test_hoso.HoSoTest.test_main_uses_new_consent_checker_and_can_be_called_twice) ... ok
+test_matrix_counts_distinct_real_clips_at_threshold_and_empty_cells (test_hoso.HoSoTest.test_matrix_counts_distinct_real_clips_at_threshold_and_empty_cells) ... ok
+test_missing_unknown_and_wrong_person_have_distinct_rules (test_hoso.HoSoTest.test_missing_unknown_and_wrong_person_have_distinct_rules) ... ok
+test_multiple_invalid_fields_are_one_flag_per_file (test_hoso.HoSoTest.test_multiple_invalid_fields_are_one_flag_per_file) ... ok
+test_synthetic_test_and_leakage_are_not_the_same_rule (test_hoso.HoSoTest.test_synthetic_test_and_leakage_are_not_the_same_rule) ... ok
+test_train_val_is_not_train_test_leakage (test_hoso.HoSoTest.test_train_val_is_not_train_test_leakage) ... ok
+test_valid_consent_and_synthetic_need_no_flag (test_hoso.HoSoTest.test_valid_consent_and_synthetic_need_no_flag) ... ok
+test_ear_five_wrong_five_correct (test_minh_ear.StudentRulesTest.test_ear_five_wrong_five_correct) ... ok
+test_missing_frame_breaks_ear_run (test_minh_ear.StudentRulesTest.test_missing_frame_breaks_ear_run) ... ok
+test_csv_bom_and_invalid_position (test_qc.GradingTest.test_csv_bom_and_invalid_position) ... ok
+test_duplicate_and_clip_warning_do_not_increase_recall (test_qc.GradingTest.test_duplicate_and_clip_warning_do_not_increase_recall) ... ok
+test_optional_false_positive_does_not_lower_required_precision (test_qc.GradingTest.test_optional_false_positive_does_not_lower_required_precision) ... ok
+test_overlapping_location_does_not_match_other_type (test_qc.GradingTest.test_overlapping_location_does_not_match_other_type) ... ok
+test_report_comparison_ignores_order_and_preserves_counts_and_evidence (test_qc.GradingTest.test_report_comparison_ignores_order_and_preserves_counts_and_evidence) ... ok
+test_thresholds_are_closed_at_lower_bound (test_qc.GradingTest.test_thresholds_are_closed_at_lower_bound) ... ok
+test_ffmpeg_no_output_is_an_error (test_qc.StudentToolsTest.test_ffmpeg_no_output_is_an_error) ... ok
+test_missing_age_can_be_reported_alongside_duplicate_seat (test_qc.StudentToolsTest.test_missing_age_can_be_reported_alongside_duplicate_seat) ... ok
+test_five_wrong_five_correct_through_checker (test_vu_oms.OmsAiTest.test_five_wrong_five_correct_through_checker) ... ok
+test_missing_skeleton_is_separate_rule (test_vu_oms.OmsAiTest.test_missing_skeleton_is_separate_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.088s
+
+OK

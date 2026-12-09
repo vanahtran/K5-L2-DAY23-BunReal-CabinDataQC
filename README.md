@@ -1,5 +1,7 @@
 # Day 23 · GĐ2 — Thực hành: kiểm chéo lô cabin CAB-B01 theo Bài 1–4
 
+**Bài làm BunReal:** đã tích hợp TODO-1…7; 20/20 test đạt; lô luyện precision bắt buộc 83,9%, recall 100%. Xem [bộ nộp](ket-qua/README.md), [thành viên](TEAM.md) và [Ô 4 — Hold](report/team/group_report.md). Chạy `python src/soat_bai_nop.py` để kiểm report tái tạo và độ phủ issue.
+
 AI20K · L2–L3 · Section 6 Trong cabin. Buổi 4 giờ: lý thuyết + demo, rồi 60 phút thực hành trong lớp.
 Phần còn lại là **Lab Assignment** làm theo nhóm. Xem [hướng dẫn nộp](SUBMISSION.md) về fork, hồ sơ và hạn LMS.
 

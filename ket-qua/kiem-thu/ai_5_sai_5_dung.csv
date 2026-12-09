@@ -1,0 +1,11 @@
+﻿ca,loai,tham_so,baseline,so_co_ky_vong,so_co_thuc_te,ket_qua
+S1_5_frame,SAI,{},0.3,1,1,PASS
+S2_kinh_baseline_thap,SAI,"{""base"": 0.12, ""low"": 0.04}",0.12,1,1,PASS
+S3_18_frame,SAI,"{""length"": 18}",0.3,1,1,PASS
+S4_sat_duoi_45pct,SAI,"{""low"": 0.13499}",0.3,1,1,PASS
+S5_frame_khong_bat_dau_0,SAI,"{""start"": 100}",0.3,1,1,PASS
+D1_chi_4_frame,DUNG,"{""length"": 4}",0.3,0,0,PASS
+D2_dung_45pct,DUNG,"{""low"": 0.135}",0.3,0,0,PASS
+D3_nhan_closed,DUNG,"{""label"": ""closed""}",0.3,0,0,PASS
+D4_ca_clip_kinh_EAR_thap,DUNG,"{""base"": 0.1, ""low"": 0.1}",0.1,0,0,PASS
+D5_thieu_diem,DUNG,"{""missing"": true}",0.3,0,0,PASS
