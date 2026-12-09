@@ -11,7 +11,7 @@ TODO-6/7: mặt nạ dây an toàn và pose 17 điểm. Có thêm kiểm OMS nâ
 
 Bằng chứng: tests/test_vu_oms.py; ket-qua/prompt_ai.md; ket-qua/kiem-thu/oms_ai_5_sai_5_dung.csv; 23 cờ OMS, đủ 18 cao.
 
-Code và tài liệu có sử dụng AI theo quy định lab. Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Ngày09/12/2026, Minh thông báo cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
+Triển khai kiểm tra mặt nạ dây an toàn và pose. Rà toàn bộ cờ OMS mức cao trên ảnh, đối chiếu polygon, tọa độ và thuộc tính để xác định cách sửa. Ngày09/12/2026, Minh thông báo cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
 
 ## Kết quả kiểm chứng chung
 

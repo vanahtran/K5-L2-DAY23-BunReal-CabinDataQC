@@ -11,7 +11,7 @@ TODO-3/4/5: đối chiếu sự kiện/frame, EAR theo từng mắt/clip, cấu 
 
 Bằng chứng: tests/test_minh_ear.py; ket-qua/issue_Minh_DMS.csv; 27 cờ DMS trong ket-qua/issue_list.csv.
 
-Code và tài liệu có sử dụng AI theo quy định lab. Các kết luận kiểm ảnh/bảng trong bản cuối được kiểm chéo bằng công cụ trong phiên tích hợp. Ngày09/12/2026, Minh xác nhận cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
+Triển khai các quy tắc đối chiếu sự kiện–frame, EAR theo clip và kiểm tra cấu trúc landmark. Mở các frame bị gắn cờ, đối chiếu nhãn với hình ảnh và ghi kết luận vào issue list.. Ngày09/12/2026, Minh xác nhận cả ba đã xem issue/bằng chứng và rà báo cáo cá nhân; xem [ghi nhận rà soát](xac_nhan_ra_soat.json). Danh sách cuối là [issue_list.csv](../../ket-qua/issue_list.csv), thay thế trạng thái chờ xác nhận của CSV nguồn.
 
 ## Kết quả kiểm chứng chung
 

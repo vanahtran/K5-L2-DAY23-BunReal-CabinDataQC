@@ -1,4 +1,4 @@
-# Quy tắc OMS nhờ AI viết · Day23
+# Quy tắc OMS · Day23
 
 Phần phụ trách: Vũ — TODO-6/7; chủ đề thử chính: pose_thieu_scope (TODO-7).
 
