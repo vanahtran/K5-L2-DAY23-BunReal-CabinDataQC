@@ -27,4 +27,4 @@ Cờ máy là câu hỏi. Cần đối chiếu ảnh/frame và bảng liên quan
 
 Rà lại phần việc và kết luận với bằng chứng, xử lý các lỗi được giao trong quy trình thực tế và tái QC. Với bài lab, giữ đầu vào nguyên trạng. Nhóm quyết định Hold theo [Ô 4](group_report.md); hoàn tất bài nộp không đồng nghĩa được Release dữ liệu.
 
-Tự rà mức tự chấm tại `local/tu_cham_2A202603129.csv`; tự nộp URL fork public và Ô 5 bằng tài khoản LMS theo hạn Coach. Ô 5 không đưa lên fork public.
+Ô 5 được nộp trên repo theo yêu cầu mới của Coach: [CSV tự chấm của Minh](tu_cham_2A202603129.csv). Sáu mức 2/3 là đề xuất dựa trên sản phẩm và bằng chứng từ Day16–23; mỗi dòng có việc cụ thể cần củng cố trước Day24. Đây là mức tự chấm đề xuất, không phải điểm Coach chấm. Không nộp CSV Ô 5 qua LMS theo hướng dẫn mới.

@@ -20,7 +20,7 @@
 | Hồ sơ | Trần Anh Văn | TODO-1/2; 7 cờ hồ sơ đã đối chiếu bảng gốc |
 | Ô 4 và quyết định lô | Trần Anh Văn tổng hợp | report/team/group_report.md: Hold; 77 cờ máy, 57 cờ kiểm chéo |
 | Báo cáo cá nhân | Cả ba | Ba báo cáo đặt tên theo MSSV trong report/team/ |
-| Ô 5 riêng | Từng người tự nộp | local/tu_cham_<MSSV>.csv, được Git bỏ qua; không đưa lên fork public |
+| Ô 5 — Đinh Hữu Minh | Đinh Hữu Minh | [report/team/tu_cham_2A202603129.csv](report/team/tu_cham_2A202603129.csv), nộp trên repo theo yêu cầu mới của Coach |
 
 ## Kiểm chứng phiên bản tích hợp
 
@@ -30,6 +30,6 @@
 - Issue list cuối: 57 dòng, 52 cờ có vấn đề cần sửa, 5 cờ hợp lệ. Nhiều cờ cùng nguyên nhân, không phải 52 lỗi độc lập.
 - Các kết luận ảnh/bảng được kiểm chéo với trợ lý trong phiên tích hợp; không ghi nhận thành viên đã tự ký xác nhận khi chưa có xác nhận riêng. Phân công kiểm chéo ở bảng trên không thay cho lịch sử thực hiện.
 - Dữ liệu đầu vào lo/ và luyen/ giữ nguyên; các việc sửa dữ liệu trong issue list là đề xuất, chưa thực hiện trên bộ lab.
-- Từng thành viên phải tự nộp URL fork và Ô 5 bằng tài khoản LMS, theo hạn Coach công bố. Ô 5 có mức tự chấm đề xuất, cần mỗi người rà lại theo năng lực thực tế.
+- Theo yêu cầu mới của Coach, Ô 5 nộp trên repo. CSV của Minh có đủ sáu mức tự chấm đề xuất, bằng chứng và việc trước Day24. Các thành viên hoàn thiện phần tự chấm của mình theo năng lực thực tế; hạn nộp theo Coach công bố.
 
 Xem [Ô 4](report/team/group_report.md), [danh mục bộ nộp](ket-qua/README.md) và [hướng dẫn tích hợp](docs/tich-hop-ho-so.md).

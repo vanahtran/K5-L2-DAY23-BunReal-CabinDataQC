@@ -25,4 +25,4 @@ Chạy tại gốc repo:
 .venv/bin/python src/soat_bai_nop.py
 ```
 
-Không có đáp án CAB-B01; không tuyên bố điểm chấm chính thức. Không đưa `local/tu_cham_*.csv` lên fork public. Mỗi thành viên tự nộp URL fork và Ô 5 riêng trên LMS theo SUBMISSION.md. Mức tự chấm là đề xuất dựa trên bằng chứng repo, từng người rà lại trước khi gửi.
+Không có đáp án CAB-B01; không tuyên bố điểm chấm chính thức. Theo yêu cầu mới của Coach, Ô 5 nộp trên repo theo [SUBMISSION.md](../SUBMISSION.md). CSV của Minh ở [report/team/tu_cham_2A202603129.csv](../report/team/tu_cham_2A202603129.csv); không đưa bản nháp trong `local/` lên repo. Mức tự chấm là đề xuất dựa trên sản phẩm và bằng chứng, từng người rà theo năng lực thực tế.

@@ -13,3 +13,4 @@ __pycache__/
 /out/
 /local/
 tu_cham_*.csv
+!/report/team/tu_cham_2A202603129.csv

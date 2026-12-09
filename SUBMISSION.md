@@ -27,9 +27,11 @@ git status --short
 
 Soát danh sách tệp, commit và push bài lên fork. Mỗi thành viên tự nộp **URL fork public** trên LMS bằng tài khoản cá nhân. Giữ nguyên dữ liệu đầu vào của bài. Coach chạy lại script ở commit đã nhận trên bản CAB-B01 chuẩn từ repo phát hành. Điểm script lấy từ report tái tạo. Coach dùng CSV trong fork để ghi nhận chênh lệch và đối chiếu danh sách issue với các cờ của report tái tạo.
 
-## Nộp riêng Ô 5
+## Nộp Ô 5 trên repo — cập nhật 09/12/2026
 
-Mỗi thành viên sao chép `mau/tu_cham.csv` thành `local/tu_cham_<MSSV>.csv`, điền mẫu và tải tệp lên mục nộp riêng Day 23 trên LMS mà Coach công bố cho lớp. Coach phải công bố mục nhận có quyền xem giới hạn trước khi phát bài. Giữ báo cáo cá nhân trong `report/team/` và Ô 5 trong `local/`. Git bỏ qua `local/` và tệp `tu_cham_<MSSV>.csv`.
+Theo yêu cầu mới của Coach do nhóm cung cấp, CSV Ô 5 được commit và push lên repo, không nộp qua LMS. Giữ schema của `mau/tu_cham.csv`, điền đủ sáu nhóm kỹ năng với điểm 1–3, bằng chứng và việc cụ thể trước Day24; lưu tại `report/team/tu_cham_<MSSV>.csv` và dẫn liên kết từ báo cáo cá nhân.
+
+File của Minh: [report/team/tu_cham_2A202603129.csv](report/team/tu_cham_2A202603129.csv). `.gitignore` mở ngoại lệ đúng file này; `local/` và các bản nháp cá nhân khác tiếp tục được bỏ qua. Thành viên bổ sung file của mình thì mở ngoại lệ tương ứng trước khi commit. Hướng dẫn nộp Ô 5 riêng qua LMS trước đây được thay bằng mục này.
 
 ## Hạn nộp
 

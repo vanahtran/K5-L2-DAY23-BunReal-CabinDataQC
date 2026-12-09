@@ -6,7 +6,7 @@
 | Issue list | 25 | Ít nhất 20 cờ đã xác nhận, đủ cờ OMS mức cao trên report tái tạo. Có đúng vị trí, bằng chứng, điều khoản guideline, người xử lý và việc cần làm. Quyết định phân biệt lỗi thật và hợp lệ |
 | Ô 4 và quyết định lô | 20 | Số liệu khớp report tái tạo, mô tả cách chọn mẫu, ghi phần có thể bỏ lọt và dẫn issue cho quyết định |
 | Quy tắc nhờ AI | 10 | Prompt đủ bốn phần, quy tắc bám guideline, có kết quả thử 5 sai và 5 đúng |
-| Ô 5 tự chấm | 5 | Mỗi thành viên nộp riêng Ô 5 qua LMS, có bằng chứng và việc cụ thể trước Day 24 |
+| Ô 5 tự chấm | 5 | Mỗi thành viên nộp CSV Ô 5 trên repo theo yêu cầu mới của Coach, có bằng chứng và việc cụ thể trước Day 24 |
 | Quy tắc nâng cao | +10 | Tối đa 2,5 điểm mỗi nhóm gồm danh tính nâng cao, MAR/kịch bản, OMS nâng cao và vị trí Bài 3 |
 
 ## 40 điểm script
